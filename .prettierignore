@@ -1,0 +1,9 @@
+# Hand-wrapped prose keeps its own formatting.
+*.md
+
+# Formatted by their own toolchains (dotnet format, Ruff).
+services/
+
+# Generated.
+package-lock.json
+packages/shared/src/api/schema.ts
