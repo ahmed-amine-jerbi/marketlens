@@ -8,6 +8,8 @@ and how old it is. It's for information only, not financial advice.
 
 ![Converting ETH to euros, opening Bitcoin, reading its seven-day forecast range and comparing two points on the chart](docs/images/marketlens-preview.webp)
 
+https://github.com/user-attachments/assets/e1d4e504-5602-4c4c-a0a7-cd8dff833a9f
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/images/screenshot-home-dark.png">
   <img alt="The Marketlens home page: a watchlist with Bitcoin, Ethereum, the euro and an S&P 500 ETF, each with its live price, change and freshness, the day's biggest crypto moves, and a converter showing 1 BTC in US dollars." src="docs/images/screenshot-home-light.png">
