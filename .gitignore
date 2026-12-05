@@ -1,13 +1,7 @@
-# AI-assisted development tooling and its build record stay on the developer's machine.
-.claude/
-CLAUDE.md
-docs/pipeline/
-
 # Local configuration and secrets
 .env
 .env.*
 !.env.example
-.claude/settings.local.json
 
 # Node
 node_modules/

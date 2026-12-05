@@ -74,8 +74,6 @@ Full list with walkthroughs: [features/README.md](features/README.md).
 
 ## 6. Conventions
 
-[CLAUDE.md](../CLAUDE.md) is the rulebook; the `review-ready-code` skill is the code standard.
-Project-specific:
 - One API project organised by feature folders, no MediatR or layer projects ([ADR 0002](adr/0002-single-api-with-feature-folders.md)).
 - Money and prices: `decimal` in C#, `Decimal` in Python, strings in JSON and TypeScript.
 - Timestamps are UTC and named `…Utc`.
