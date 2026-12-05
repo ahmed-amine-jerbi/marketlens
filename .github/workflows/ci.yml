@@ -61,7 +61,7 @@ jobs:
         working-directory: services/forecaster
     steps:
       - uses: actions/checkout@v7
-      # Third-party actions are pinned to a commit SHA; Dependabot updates them.
+      # Third-party actions are pinned to a commit SHA; bump the SHA and the version comment together.
       - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           working-directory: services/forecaster
