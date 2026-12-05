@@ -19,23 +19,10 @@ services:
       timeout: 3s
       retries: 10
 
-  # Catches confirmation and password-reset emails locally; web UI on http://localhost:8025.
-  mailpit:
-    image: axllent/mailpit:v1.34.0
-    ports:
-      - "127.0.0.1:1025:1025"
-      - "127.0.0.1:8025:8025"
-    healthcheck:
-      test: ["CMD", "/mailpit", "readyz"]
-      interval: 5s
-      timeout: 3s
-      retries: 10
-
   api:
     build: services/api
     environment:
       DATABASE_URL: Host=postgres;Port=5432;Database=${POSTGRES_DB:-marketlens};Username=${POSTGRES_USER:-marketlens};Password=${POSTGRES_PASSWORD:-change-me-local-only}
-      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8080}
       # Only nginx, on this network, may set the client IP (D35).
       ForwardedHeaders__KnownNetworks__0: 172.28.0.0/16
       FINNHUB_API_KEY: ${FINNHUB_API_KEY:-}
